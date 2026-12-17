@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Database User Management Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111a2e"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Ambient Glowing Orbs (Background) -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cy" values="210;170;210" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Animated Security Flow Lines (Background) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 60 260 Q 300 210 600 260 T 1140 240">
+      <animate attributeName="stroke-opacity" values="0.15;0.4;0.15" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 70 Q 350 30 650 75 T 1140 55" stroke="#34d399" stroke-opacity="0.18">
+      <animate attributeName="stroke-opacity" values="0.12;0.35;0.12" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Pulse Nodes (Edges only, away from center text) -->
+  <g>
+    <circle cx="105" cy="160" r="5" fill="#3b82f6">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1095" cy="160" r="5" fill="#10b981">
+      <animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome Database User Management
+    </text>
+    <text x="600" y="180" font-size="20" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Tools for RBAC, ABAC, Ephemeral Credentials &amp; PAM
+    </text>
+
+    <!-- Feature Pills -->
+    <g font-size="13" font-weight="600">
+      <rect x="275" y="212" width="140" height="30" rx="15" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+      <text x="345" y="232" fill="#93c5fd">RBAC &amp; ABAC</text>
+
+      <rect x="435" y="212" width="165" height="30" rx="15" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+      <text x="517" y="232" fill="#6ee7b7">Ephemeral JIT Creds</text>
+
+      <rect x="620" y="212" width="150" height="30" rx="15" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="695" y="232" fill="#c4b5fd">SSO / OIDC / LDAP</text>
+
+      <rect x="790" y="212" width="135" height="30" rx="15" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+      <text x="857" y="232" fill="#fcd34d">Zero-Trust PAM</text>
+    </g>
+  </g>
+</svg>

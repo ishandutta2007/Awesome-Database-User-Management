@@ -1,46 +1,43 @@
-# Awesome-Database-User-Management
+<div align="center">
 
-## Top Database User Management Ecosystem
+![Awesome Database User Management Banner](assets/banner.svg)
 
+# 🔐 Awesome Database User Management
 
+**Curated List of Top SaaS Platforms & Open-Source GitHub Projects for Database User Provisioning, RBAC/ABAC, Ephemeral Credentials, SSO/OIDC Federation & Privileged Access Management (PAM)**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
-*Focused on Database User Provisioning, RBAC/ABAC, Ephemeral Credentials, SSO/OIDC Federation & Privileged Access Management*  
+*Last updated: December 2026*
 
-**Last updated: December 2026**
+</div>
 
+---
 
+This repository is a comprehensive, SEO-friendly directory of **SaaS/commercial platforms** and **open-source projects** for **Database User Management**, **Identity & Access Management (IAM)**, and **Privileged Access Management (PAM)**. These tools centralize user authentication, enforce fine-grained Role-Based and Attribute-Based Access Control (RBAC/ABAC), automate ephemeral just-in-time (JIT) credential issuance, synchronize identities via SSO/OIDC/LDAP, and govern user lifecycle deprovisioning across PostgreSQL, MySQL, MongoDB, SQL Server, and cloud-native databases.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database User Management**. These tools centralize user authentication, enforce fine-grained Role-Based and Attribute-Based Access Control (RBAC/ABAC), automate ephemeral just-in-time (JIT) credential issuance, synchronize identities via SSO/OIDC/LDAP, and govern user lifecycle deprovisioning across relational, NoSQL, and cloud-native databases.
+**Ideal for:** DBAs, Security Engineers, IAM Architects, DevSecOps Teams, and Cloud Infrastructure Builders.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include MongoDB User Management, Okta, Microsoft Entra ID, JumpCloud, Teleport, StrongDM, Cyral, Auth0, SailPoint, and Rippling (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 How to Contribute](#-how-to-contribute)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, dynamic database credential engines, identity-aware database proxies, declarative role-as-code management, and open Identity Providers — ideal for DBAs, security engineers, IAM architects, and DevOps teams.
+The global **Identity and Access Management (IAM)** market is valued at **$25.3B–$29.7B in 2026** (growing at ~10–15% CAGR), while the **Privileged Access Management (PAM)** segment—critical for database access—is estimated at **$4.5B–$5.3B in 2026** (~12–22% CAGR). Rather than being a winner-take-all market, the sector is **moderately to highly fragmented** across specialized sub-segments (workforce IAM, IGA, and database PAM), though it is steadily consolidating as major vendors (e.g., Delinea acquiring StrongDM, Varonis acquiring Cyral) absorb niche JIT and database security startups into unified platforms.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +52,104 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[StrongDM](https://strongdm.com)** | Zero-trust Privileged Access Management (PAM) platform connecting IdPs (Okta, Entra ID, Google Workspace) directly to databases for automated user onboarding, temporary access grants, and instant offboarding. | **~$50–$70/user/month** (historical entry-level, billed annually, 10–20 seat minimum; now custom quote). | **14-day free trial:** Proof-of-concept evaluation period available upon request via sales (no self-serve signup). | **~$16M** pre-acq est. revenue (acquired by Delinea, **$400M+** ARR, Mar 2026) |
 | **[Cyral](https://cyral.com)** | Stateless database security and access governance control plane enforcing SSO-backed identity mapping, dynamic role assignment, and fine-grained policy checks without modifying database user tables. | **$50/month** starting paid tier (Professional tiers scale from ~$525/DB/month). | **Free forever (basic):** $0/mo limited to 1 user with unlimited databases for discovery; **14-day free trial** for On-Call Access Management. | **$25M** acquisition price (acquired by Varonis, Mar 2025) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[OpenBao](https://github.com)**  
-
-  Linux Foundation-backed open-source secrets engine that dynamically generates short-lived, unique database users and passwords on demand and automatically revokes them when leases expire.
-
-
-
-- **[Teleport (Community Edition)](https://github.com)**  
-
-  Open-source identity-aware access proxy supporting PostgreSQL, MySQL, MongoDB, CockroachDB, and Redis with SSO login, short-lived certificates, and RBAC.
-
-
-
-- **[Keycloak](https://github.com)**  
-
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Flagship open-source Identity and Access Management (IAM) server supporting OAuth 2.0, OIDC, SAML, and LDAP federation to manage users and groups for database proxies and GUIs.
 
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+  Industry-standard secrets management platform with dynamic database secrets engines that generate short-lived, least-privilege credentials for PostgreSQL, MySQL, MongoDB, and Oracle.
 
-
-- **[Authentik](https://github.com)**  
-
-  Modern, flexible open-source Identity Provider (IdP) supporting OAuth2/OIDC, SAML, LDAP, and SCIM for centralizing database proxy authentication and user lifecycle workflows.
-
-
-
-- **[Boundary (HashiCorp)](https://github.com)**  
-
-  Open-source identity-based access controller providing audited, just-in-time user sessions to private databases without sharing static credentials or exposing network endpoints.
-
-
-
-- **[pg_ldap_sync](https://github.com)**  
-
-  Open-source utility for synchronizing users, groups, and role memberships from LDAP or Active Directory directly into PostgreSQL database roles.
-
-
-
-- **[ldap2pg](https://github.com)**  
-
-  Declarative command-line tool written in Go that synchronizes PostgreSQL roles, privileges, and default permissions from YAML configurations and LDAP directories.
-
-
-
-- **[Percona PAM Authentication Plugin (Percona Server)](https://github.com)**  
-
-  Open-source Pluggable Authentication Module (PAM) plugin allowing MySQL and Percona Server to authenticate database users against Linux PAM, LDAP, Kerberos, and 2FA systems.
-
-
-
-- **[Infisical](https://github.com)**  
-
+- **[Infisical](https://github.com/Infisical/infisical)** [![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
   Open-source secrets management platform featuring dynamic database credential leases, automated password rotation, and role-based team access controls.
 
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  Open-source authentication and authorization server providing SSO and multi-factor authentication (MFA) in front of self-hosted database web GUIs.
 
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Modern, flexible open-source Identity Provider (IdP) supporting OAuth2/OIDC, SAML, LDAP, and SCIM for centralizing database proxy authentication and user lifecycle workflows.
 
-- **[Apache Ranger](https://github.com)**  
+- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  Open-source identity-aware access proxy supporting PostgreSQL, MySQL, MongoDB, CockroachDB, and Redis with SSO login, short-lived certificates, and RBAC.
 
-  Centralized open-source security framework providing fine-grained user and group access policies, dynamic column masking, and row-level filtering across data platforms.
-
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
-  CNCF declarative policy engine used to evaluate user roles, JWT claims, and fine-grained database authorization rules in real time.
-
-
-
-- **[Cerbos](https://github.com)**  
-
-  Open-source, stateless authorization engine enabling fine-grained role-based and attribute-based access control (RBAC/ABAC) policies for database queries and user roles.
-
-
-
-- **[SpiceDB](https://github.com)**  
-
-  Open-source, Google Zanzibar-inspired permissions database for modeling and querying fine-grained, relationship-based user permissions (ReBAC) across multi-tenant data stores.
-
-
-
-- **[OpenLDAP](https://github.com)**  
-
-  Battle-tested open-source implementation of the Lightweight Directory Access Protocol (LDAP) widely used as a centralized enterprise user directory for PostgreSQL, MySQL, and Oracle.
-
-
-
-- **[FreeIPA](https://github.com)**  
-
-  Integrated open-source identity and authentication solution for Linux/Unix environments combining LDAP, Kerberos, DNS, and a Certificate Authority for database user authentication.
-
-
-
-- **[ZITADEL](https://github.com)**  
-
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Cloud-native open-source identity infrastructure offering OIDC, OAuth 2.0, SAML, passkeys, and multi-tenant user/role management with an immutable audit trail.
 
+- **[oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers)  
+  Reverse proxy providing OIDC/OAuth2 authentication via Google, GitHub, or Keycloak for internal database dashboards like pgAdmin or Adminer.
 
-
-- **[Casdoor](https://github.com)**  
-
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   Open-source UI-first Identity and Access Management (IAM) / Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, CAS, and LDAP for database admin portals.
 
-
-
-- **[Terraform / OpenTofu Database Providers](https://github.com)**  
-
-  Open-source Infrastructure-as-Code CLI and providers (`postgresql`, `mysql`, `mongodb`) enabling GitOps-driven declarative management of database users, roles, and grants.
-
-
-
-- **[Bytebase](https://github.com)**  
-
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![GitHub stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
   Open-source database DevSecOps workspace featuring a centralized user access control panel, just-in-time database permission requests, and approval workflows.
 
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  CNCF declarative policy engine used to evaluate user roles, JWT claims, and fine-grained database authorization rules in real time.
 
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+  Open-source OpenID Connect (OIDC) identity hub that federates authentication from LDAP, SAML, and GitHub to database proxies and Kubernetes-hosted data tools.
 
-- **[MidPoint (Evolveum)](https://github.com)**  
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Linux Foundation-backed open-source secrets engine that dynamically generates short-lived, unique database users and passwords on demand and automatically revokes them when leases expire.
 
+- **[SpiceDB](https://github.com/authzed/spicedb)** [![GitHub stars](https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white)](https://github.com/authzed/spicedb/stargazers)  
+  Open-source, Google Zanzibar-inspired permissions database for modeling and querying fine-grained, relationship-based user permissions (ReBAC) across multi-tenant data stores.
+
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+  High-performance MySQL/MariaDB proxy supporting frontend/backend user mapping, connection limits per user, and SSL/TLS authentication.
+
+- **[Ory Keto](https://github.com/ory/keto)** [![GitHub stars](https://img.shields.io/github/stars/ory/keto?style=social&color=white)](https://github.com/ory/keto/stargazers)  
+  Open-source Zanzibar-based access control server for managing fine-grained RBAC and ReBAC permissions across microservices and database APIs.
+
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  Identity-aware zero-trust access proxy that enforces context-aware authorization policies for internal web apps, database admin UIs, and TCP services.
+
+- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+  Open-source, stateless authorization engine enabling fine-grained role-based and attribute-based access control (RBAC/ABAC) policies for database queries and user roles.
+
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+  Lightweight PostgreSQL connection pooler supporting centralized `auth_query` user lookups, SCRAM-SHA-256, and HBA user access rules.
+
+- **[Boundary (HashiCorp)](https://github.com/hashicorp/boundary)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/boundary?style=social&color=white)](https://github.com/hashicorp/boundary/stargazers)  
+  Open-source identity-based access controller providing audited, just-in-time user sessions to private databases without sharing static credentials or exposing network endpoints.
+
+- **[Percona Server (PAM Auth Plugin)](https://github.com/percona/percona-server)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+  Open-source Pluggable Authentication Module (PAM) plugin allowing MySQL and Percona Server to authenticate database users against Linux PAM, LDAP, Kerberos, and 2FA systems.
+
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Centralized open-source security framework providing fine-grained user and group access policies, dynamic column masking, and row-level filtering across data platforms.
+
+- **[MidPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Comprehensive open-source Identity Governance and Administration (IGA) platform automating user provisioning, role-based access control, and periodic database access reviews.
 
+- **[ldap2pg](https://github.com/dalibo/ldap2pg)** [![GitHub stars](https://img.shields.io/github/stars/dalibo/ldap2pg?style=social&color=white)](https://github.com/dalibo/ldap2pg/stargazers)  
+  Declarative command-line tool written in Go that synchronizes PostgreSQL roles, privileges, and default permissions from YAML configurations and LDAP directories.
 
+---
 
-### Additional Strong Open-Source Options
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-User-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-User-Management&type=date&legend=top-left)
 
+---
 
-- **[Authelia](https://github.com)** — Open-source authentication and authorization server providing SSO and multi-factor authentication (MFA) in front of self-hosted database web GUIs.
+## 💖 Support
 
-- **[oauth2-proxy](https://github.com)** — Reverse proxy providing OIDC/OAuth2 authentication via Google, GitHub, or Keycloak for internal database dashboards like pgAdmin or Adminer.
+Thank you for exploring **Awesome Database User Management**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your engineering and security teams
 
-- **[psql / PostgreSQL Row-Level Security (RLS)](https://github.com)** — Native PostgreSQL fine-grained user access mechanism restricting which rows individual database users can query or modify.
+☕ **Buy me a coffee:** [Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
 
-- **[ProxySQL](https://github.com)** — High-performance MySQL/MariaDB proxy supporting frontend/backend user mapping, connection limits per user, and SSL/TLS authentication.
+---
 
-- **[PgBouncer](https://github.com)** — Lightweight PostgreSQL connection pooler supporting centralized `auth_query` user lookups, SCRAM-SHA-256, and HBA user access rules.
+## 🤝 How to Contribute
+
+Contributions are always welcome! Open a Pull Request to add or update SaaS platforms and open-source projects. Please keep descriptions factual, include official links, and follow the existing formatting.
