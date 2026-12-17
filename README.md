@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Database User Management](https://mongodb.com)**  
-
-  Managed identity and access control system for MongoDB supporting SCRAM-SHA-256, X.509 certificates, AWS IAM federation, OIDC/OAuth 2.0 workforce identity, and custom role-based privileges.
-
-
-
-- **[Okta Workforce Identity Cloud](https://okta.com)**  
-
-  Enterprise Identity and Access Management (IAM) platform providing SSO, MFA, OIDC token federation, and automated user lifecycle provisioning for cloud databases and access proxies.
-
-
-
-- **[Microsoft Entra ID (formerly Azure AD)](https://microsoft.com)**  
-
-  Cloud-based identity and directory service offering native passwordless authentication, managed identities, and conditional access policies for Azure SQL, PostgreSQL, MySQL, and Cosmos DB.
-
-
-
-- **[JumpCloud](https://jumpcloud.com)**  
-
-  Open directory platform unifying cloud LDAP, RADIUS, SSO, and user lifecycle management to centrally authenticate engineers across Linux servers and database environments.
-
-
-
-- **[Teleport (Enterprise / Cloud)](https://goteleport.com)**  
-
-  Identity-native infrastructure access plane replacing static database usernames and passwords with short-lived X.509 certificates, SSO integration, and granular role mappings.
-
-
-
-- **[StrongDM](https://strongdm.com)**  
-
-  Zero-trust Privileged Access Management (PAM) platform connecting IdPs (Okta, Entra ID, Google Workspace) directly to databases for automated user onboarding, temporary access grants, and instant offboarding.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Stateless database security and access governance control plane enforcing SSO-backed identity mapping, dynamic role assignment, and fine-grained policy checks without modifying database user tables.
-
-
-
-- **[Auth0 (by Okta)](https://auth0.com)**  
-
-  Developer-centric authentication and authorization platform providing OAuth 2.0, OIDC, machine-to-machine tokens, and custom claims for securing database APIs and developer workspaces.
-
-
-
-- **[SailPoint Identity Security Cloud](https://sailpoint.com)**  
-
-  Enterprise Identity Governance and Administration (IGA) platform automating database access certifications, separation-of-duties (SoD) checks, and role mining.
-
-
-
-- **[Rippling IT & Identity Management](https://rippling.com)**  
-
-  Unified workforce directory that automatically provisions and revokes database roles, SSO app assignments, and SSH/database proxy permissions based on HR role changes.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Entra ID](https://microsoft.com)** | Cloud-based identity and directory service offering native passwordless authentication, managed identities, and conditional access policies for Azure SQL, PostgreSQL, MySQL, and Cosmos DB. | **$7.00/user/month** (Entra ID P1, billed annually; P2 at $10/user/mo). | **Free forever:** $0/mo; basic user/group management, SSO for Azure/M365, and tenant-wide MFA via Security Defaults (no Conditional Access or PIM; External ID free up to 50,000 MAUs/mo). | **~$3.14T** market cap; **$331.84B** FY26 revenue |
+| **[Okta Workforce Identity Cloud](https://okta.com)** | Enterprise Identity and Access Management (IAM) platform providing SSO, MFA, OIDC token federation, and automated user lifecycle provisioning for cloud databases and access proxies. | **$6.00/user/month** (Starter Plan, billed annually; $1,500 annual minimum spend). | **30-day free trial:** Full Workforce Identity evaluation (typically up to 100 test users; no permanent free tier). | **~$34B–$38B** market cap; **$2.92B** FY26 revenue |
+| **[Auth0 (by Okta)](https://auth0.com)** | Developer-centric authentication and authorization platform providing OAuth 2.0, OIDC, machine-to-machine tokens, and custom claims for securing database APIs and developer workspaces. | **$35/month** (B2C Essentials, up to 500 MAUs) or **$150/month** (B2B Essentials, up to 500 MAUs). | **Free forever:** Up to **25,000 MAUs**, 1 custom domain, 5 organizations, 1 enterprise connection, 1-day log retention, and 2 req/sec Management API cap. | **~$34B–$38B** parent (Okta) market cap; **$2.92B** FY26 revenue |
+| **[MongoDB Atlas Database User Management](https://mongodb.com)** | Managed identity and access control system for MongoDB supporting SCRAM-SHA-256, X.509 certificates, AWS IAM federation, OIDC/OAuth 2.0 workforce identity, and custom role-based privileges. | **~$0.011/hour** (~$8–$30/mo Flex Tier); Dedicated M10+ starts at **$0.08/hour** (~$57+/mo). | **Free forever (M0):** 512 MB storage, 100 ops/sec, 500 concurrent connections, 10 GB in/out per 7 days, 1 cluster/project, pauses after 30 days of inactivity. | **~$18B–$27B** market cap; **$2.46B** FY26 revenue |
+| **[Rippling IT & Identity Management](https://rippling.com)** | Unified workforce directory that automatically provisions and revokes database roles, SSO app assignments, and SSH/database proxy permissions based on HR role changes. | **$8/employee/month** base platform + **$40/mo** base fee + **~$6+/user/month** for IT/IAM add-on. | **No public free tier or self-serve trial:** Sales-led demo only (eligible VC-backed US startups may qualify for up to 6 months free via Startup Program). | **$16.8B** valuation (Series G); **$1B+** ARR |
+| **[SailPoint Identity Security Cloud](https://sailpoint.com)** | Enterprise Identity Governance and Administration (IGA) platform automating database access certifications, separation-of-duties (SoD) checks, and role mining. | **~$6–$9/identity/month** (Business tier est.; ~$75,000/year typical minimum enterprise spend). | **No public free tier or self-serve trial:** Requires enterprise/partner tenant or SailPoint Developer Community ambassador qualification (400+ contribution points). | **~$13.8B–$14.2B** market cap; **~$1.16B** FY26 revenue |
+| **[JumpCloud](https://jumpcloud.com)** | Open directory platform unifying cloud LDAP, RADIUS, SSO, and user lifecycle management to centrally authenticate engineers across Linux servers and database environments. | **$9/user/month** (Device Mgmt, billed annually) or **$11/user/month** (SSO, billed annually). | **30-day free trial:** Full platform evaluation for new accounts (legacy "Free for 10 users & 10 devices" tier discontinued for signups after Feb 1, 2024). | **~$2.6B** valuation (Series F); **$150M–$200M+** est. revenue |
+| **[Teleport (Enterprise / Cloud)](https://goteleport.com)** | Identity-native infrastructure access plane replacing static database usernames and passwords with short-lived X.509 certificates, SSO integration, and granular role mappings. | **~$50,000/year** starting enterprise contracts (25-user minimum; custom quote by MAUs & protected resources). | **14-day free trial:** Auto-provisioned, full-featured Teleport Enterprise Cloud tenant (`*.teleport.sh`). | **$1.1B** valuation (Series C); **~$27M+** est. ARR |
+| **[StrongDM](https://strongdm.com)** | Zero-trust Privileged Access Management (PAM) platform connecting IdPs (Okta, Entra ID, Google Workspace) directly to databases for automated user onboarding, temporary access grants, and instant offboarding. | **~$50–$70/user/month** (historical entry-level, billed annually, 10–20 seat minimum; now custom quote). | **14-day free trial:** Proof-of-concept evaluation period available upon request via sales (no self-serve signup). | **~$16M** pre-acq est. revenue (acquired by Delinea, **$400M+** ARR, Mar 2026) |
+| **[Cyral](https://cyral.com)** | Stateless database security and access governance control plane enforcing SSO-backed identity mapping, dynamic role assignment, and fine-grained policy checks without modifying database user tables. | **$50/month** starting paid tier (Professional tiers scale from ~$525/DB/month). | **Free forever (basic):** $0/mo limited to 1 user with unlimited databases for discovery; **14-day free trial** for On-Call Access Management. | **$25M** acquisition price (acquired by Varonis, Mar 2025) |
 
 
 
